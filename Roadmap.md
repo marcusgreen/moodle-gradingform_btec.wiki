@@ -1,4 +1,4 @@
-##I do not know when or if I will develop these but they are my ideas for making the BTEC grading method more useful
+I do not know when or if I will develop these but they are my ideas for making the BTEC grading method more useful
 ## Progress Report
 I would like to create a report that clearly shows rows starting with student names, then the criteria for each assignment with an indication of which ones they have met and at the end an indication of what level they have achieved on the course so far.
 ## Feedback Export
