@@ -2,6 +2,7 @@ The documentation for this Moodle plugin can be found at
 https://docs.moodle.org/28/en/BTEC_marking
 See the roadmap page on the right for possible future features
 
+--Uninstalling
 The Moodle interface does not include any way of uninstalling (or disabling) advanced grading plugins (a bit of an oversight). A user of the BTEC grading plugin posted the following instructions for uninstalling. (I use MySQL Admin instead of Adminer but it does the same thing)
 
 1. Install My Adminer plugin (this allows access to the database from within Moodle)
