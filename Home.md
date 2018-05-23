@@ -3,7 +3,7 @@ https://docs.moodle.org/en/BTEC_marking
 See the roadmap page on the right for possible future features
 
 ## GDPR/Privacy API
-Unfortunately the privacy API was not completed in core Moodle for advanced grading methods so it was not possible to base the BTEC classes on that. See the discussion here
+Unfortunately the privacy API was not completed for the initial release of Moodle 3.5 for advanced grading methods so it was not possible to base the BTEC classes on that. See the discussion here
 https://moodle.org/mod/forum/discuss.php?d=370983#p1495856
 I intend to follow that ticket and work on a solution and feedback to Moodle HQ so that my solution is in line with how they will do it for core advanced grading plugins.
 
